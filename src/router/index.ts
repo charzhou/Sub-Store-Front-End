@@ -284,6 +284,16 @@ const router = createRouter({
           },
         },
         {
+          path: '/settings/doh',
+          component: () => import('@/views/settings/DohCacheMonitor.vue'),
+          meta: {
+            title: 'dohMonitor',
+            needTabBar: false,
+            needNavBack: true,
+            hideSideBarInWideScreenNarrowMode: true,
+          },
+        },
+        {
           path: '/aboutUs',
           component: () => import('@/views/settings/AboutUs.vue'),
           meta: {

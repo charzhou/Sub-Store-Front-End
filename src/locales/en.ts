@@ -119,6 +119,7 @@ export default {
       themeSetting: "Theme Setting",
       moreSetting: "More Setting",
       apiSetting: "Backend Management",
+      dohMonitor: "DoH & Cache Monitor",
       aboutUs: "About Sub-Store",
       notFound: "404 Not Found",
       askWhat: {
@@ -934,6 +935,7 @@ export default {
       },
     },
     logsTitle: 'Backend Logs',
+    dohMonitorTitle: 'DoH & Cache Monitor',
     storage: {
       gist: {
         label: "Gist",
@@ -1634,5 +1636,37 @@ export default {
       unknown: "An unknown error occurred",
       portRequired: "Host format must include port number"
     }
+  },
+  dohMonitorPage: {
+    overviewTitle: "Built-in DoH & Fallback Cache Overview",
+    detectedClientIp: "Detected Client IP",
+    refreshBtn: "Refresh",
+    flushDohBtn: "Flush DoH Cache",
+    totalQueries: "Total Queries",
+    hitRate: "Hit Rate",
+    dohCacheEntries: "DoH Cache Entries",
+    errorsCount: "Errors",
+    mappedDomains: "Mapped Domains",
+    privateUpstreams: "Private Upstreams",
+    fallbackCacheCount: "Fallback Caches",
+    enabled: "Enabled",
+    disabled: "Disabled",
+    probeTitle: "Live DoH Probe",
+    probeDomainPlaceholder: "Enter node domain or click one below",
+    probeEcsPlaceholder: "Optional ECS (e.g. 61.241.212.0)",
+    probeBtn: "Probe",
+    upstreamHealthTitle: "Upstream DoH Health",
+    domainMapTitle: "Domain → DoH Routing Map",
+    emptyDomainMap: "No mappings yet. Pull a Clash subscription to auto-discover.",
+    quickProbe: "Probe",
+    fallbackCacheTitle: "Persistent Fallback Subscription Cache",
+    clearAllBtn: "Clear All",
+    emptyFallbackCache: "No fallback cache entries yet.",
+    cachedAt: "Cached At",
+    deleteBtn: "Delete",
+    loadFailed: "Failed to load DoH monitor status",
+    flushSuccess: "Flushed {count} DoH cache entries",
+    deleteSuccess: "Fallback cache entry deleted",
+    clearAllSuccess: "Cleared {count} fallback cache entries",
   },
 };

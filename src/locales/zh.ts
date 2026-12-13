@@ -119,6 +119,7 @@ export default {
       themeSetting: '主题设置',
       moreSetting: '更多设置',
       apiSetting: '后端管理',
+      dohMonitor: 'DoH & 缓存监控',
       aboutUs: '关于 Sub-Store',
       notFound: '地址未找到',
       askWhat: {
@@ -896,6 +897,7 @@ export default {
       },
     },
     logsTitle: '后端日志',
+    dohMonitorTitle: 'DoH & 缓存监控',
     storage: {
       gist: {
         label: 'Gist 同步',
@@ -1584,5 +1586,37 @@ export default {
       unknown: '发生未知错误',
       portRequired: '主机格式需要包含端口号'
     }
+  },
+  dohMonitorPage: {
+    overviewTitle: '内置 DoH 与持久化缓存概览',
+    detectedClientIp: '当前识别公网 IP',
+    refreshBtn: '刷新',
+    flushDohBtn: '清 DoH 缓存',
+    totalQueries: 'DoH 总查询',
+    hitRate: '缓存命中率',
+    dohCacheEntries: 'DoH 内存缓存',
+    errorsCount: '失败次数',
+    mappedDomains: '已学习节点域名',
+    privateUpstreams: '私有上游数',
+    fallbackCacheCount: '订阅兜底缓存',
+    enabled: '已启用',
+    disabled: '已关闭',
+    probeTitle: '实时 DoH 探测',
+    probeDomainPlaceholder: '输入节点域名，或点击下方列表自动填入',
+    probeEcsPlaceholder: '可选 ECS (如 61.241.212.0)',
+    probeBtn: '立即探测',
+    upstreamHealthTitle: '上游 DoH 健康状态',
+    domainMapTitle: '节点域名 → DoH 路由映射',
+    emptyDomainMap: '暂无映射，拉取一次 Clash 订阅后会自动学习',
+    quickProbe: '点此探测',
+    fallbackCacheTitle: '远程订阅持久化兜底缓存',
+    clearAllBtn: '清空全部',
+    emptyFallbackCache: '暂无持久化兜底缓存',
+    cachedAt: '缓存时间',
+    deleteBtn: '删除',
+    loadFailed: '加载 DoH 监控数据失败',
+    flushSuccess: '已清空 {count} 条 DoH 缓存并重置健康锁定',
+    deleteSuccess: '已删除该条兜底缓存',
+    clearAllSuccess: '已清空 {count} 条兜底缓存',
   },
 };

@@ -644,6 +644,12 @@
           @click.stop="onClickLogs"
           is-link
         ></nut-cell>
+        <nut-cell
+          :title="$t(`myPage.dohMonitorTitle`)"
+          class="right-icon"
+          @click.stop="onClickDohMonitor"
+          is-link
+        ></nut-cell>
       </nut-cell-group>
       <nut-cell-group>
         <nut-cell
@@ -844,6 +850,9 @@ const onClickAPISetting = () => {
 };
 const onClickLogs = () => {
   router.push(`/logs`);
+};
+const onClickDohMonitor = () => {
+  router.push(`/settings/doh`);
 };
 
 const onClickShareManage = () => {

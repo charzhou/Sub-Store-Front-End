@@ -117,6 +117,7 @@ export default {
       "themeSetting": "Настройки темы",
       "moreSetting": "Дополнительные настройки",
       "apiSetting": "Управление бэкендом",
+      "dohMonitor": "Монитор DoH и кэша",
       "aboutUs": "О Sub-Store",
       "notFound": "404 Страница не найдена",
       "askWhat": {
@@ -988,6 +989,7 @@ export default {
       }
     },
     "logsTitle": "Логи бэкенда",
+    "dohMonitorTitle": "Монитор DoH и кэша",
     "storage": {
       "gist": {
         "label": "Синхронизация через Gist",
@@ -1670,5 +1672,37 @@ export default {
       "unknown": "Произошла неизвестная ошибка",
       "portRequired": "Формат хоста обязательно должен включать номер порта (например, :8000)"
     }
+  },
+  "dohMonitorPage": {
+    "overviewTitle": "Обзор DoH и резервного кэша",
+    "detectedClientIp": "Определённый IP клиента",
+    "refreshBtn": "Обновить",
+    "flushDohBtn": "Очистить DoH-кэш",
+    "totalQueries": "Всего запросов",
+    "hitRate": "Попадания в кэш",
+    "dohCacheEntries": "Записи DoH-кэша",
+    "errorsCount": "Ошибки",
+    "mappedDomains": "Домены в карте",
+    "privateUpstreams": "Приватные DoH",
+    "fallbackCacheCount": "Резервный кэш",
+    "enabled": "Включено",
+    "disabled": "Отключено",
+    "probeTitle": "Проверка DoH",
+    "probeDomainPlaceholder": "Введите домен узла или выберите ниже",
+    "probeEcsPlaceholder": "ECS (напр. 61.241.212.0)",
+    "probeBtn": "Проверить",
+    "upstreamHealthTitle": "Состояние DoH-серверов",
+    "domainMapTitle": "Карта Домен → DoH",
+    "emptyDomainMap": "Пока нет записей. Обновите Clash-подписку.",
+    "quickProbe": "Тест",
+    "fallbackCacheTitle": "Постоянный резервный кэш подписок",
+    "clearAllBtn": "Очистить всё",
+    "emptyFallbackCache": "Резервный кэш пуст.",
+    "cachedAt": "Сохранено",
+    "deleteBtn": "Удалить",
+    "loadFailed": "Не удалось загрузить статус DoH",
+    "flushSuccess": "Очищено {count} записей DoH-кэша",
+    "deleteSuccess": "Запись резервного кэша удалена",
+    "clearAllSuccess": "Очищено {count} записей резервного кэша"
   }
 };
